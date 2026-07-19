@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 图片与视频灵感提示词"
+  short_description: "从模糊主题发散多条视觉路线并生成可执行的图片与视频提示词"
+  default_prompt: "使用 $ai-image-idea-prompter 帮我为一个主题构思三种图片或视频方向，并整理成可直接生成的提示词。"
